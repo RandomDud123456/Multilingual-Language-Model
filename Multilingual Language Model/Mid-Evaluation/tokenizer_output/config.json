@@ -1,0 +1,23 @@
+{
+  "vocab_size": 32000,
+  "model_type": "ByteLevelBPE",
+  "special_tokens": [
+    "<unk>",
+    "<pad>",
+    "<s>",
+    "</s>",
+    "<en>",
+    "<te>",
+    "<mai>",
+    "<mask>"
+  ],
+  "languages": [
+    "english",
+    "telugu",
+    "maithili"
+  ],
+  "data_source": "final.txt",
+  "normalization": "NFD",
+  "pre_tokenizer": "ByteLevel",
+  "decoder": "ByteLevel"
+}
